@@ -110,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0086-partition-list](https://github.com/Akash-Kumar-11/leetcode/tree/master/0086-partition-list) |
 | [0141-linked-list-cycle](https://github.com/Akash-Kumar-11/leetcode/tree/master/0141-linked-list-cycle) |
 | [0143-reorder-list](https://github.com/Akash-Kumar-11/leetcode/tree/master/0143-reorder-list) |
+| [0148-sort-list](https://github.com/Akash-Kumar-11/leetcode/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Akash-Kumar-11/leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/Akash-Kumar-11/leetcode/tree/master/0234-palindrome-linked-list) |
 | [0567-permutation-in-string](https://github.com/Akash-Kumar-11/leetcode/tree/master/0567-permutation-in-string) |
@@ -182,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0016-3sum-closest](https://github.com/Akash-Kumar-11/leetcode/tree/master/0016-3sum-closest) |
 | [0047-permutations-ii](https://github.com/Akash-Kumar-11/leetcode/tree/master/0047-permutations-ii) |
+| [0148-sort-list](https://github.com/Akash-Kumar-11/leetcode/tree/master/0148-sort-list) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Akash-Kumar-11/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Akash-Kumar-11/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Akash-Kumar-11/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -404,6 +406,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Akash-Kumar-11/leetcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Akash-Kumar-11/leetcode/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0148-sort-list](https://github.com/Akash-Kumar-11/leetcode/tree/master/0148-sort-list) |
 ## 0-1 Knapsack
 |  |
 | ------- |
@@ -416,6 +419,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Akash-Kumar-11/leetcode/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0141-linked-list-cycle](https://github.com/Akash-Kumar-11/leetcode/tree/master/0141-linked-list-cycle) |
 | [0143-reorder-list](https://github.com/Akash-Kumar-11/leetcode/tree/master/0143-reorder-list) |
+| [0148-sort-list](https://github.com/Akash-Kumar-11/leetcode/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Akash-Kumar-11/leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0203-remove-linked-list-elements](https://github.com/Akash-Kumar-11/leetcode/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/Akash-Kumar-11/leetcode/tree/master/0206-reverse-linked-list) |
@@ -446,4 +450,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Akash-Kumar-11/leetcode/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+## Merge Sort
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/Akash-Kumar-11/leetcode/tree/master/0148-sort-list) |
 <!---LeetCode Topics End-->
