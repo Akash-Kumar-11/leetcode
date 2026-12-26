@@ -454,4 +454,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/Akash-Kumar-11/leetcode/tree/master/0148-sort-list) |
+## Database
+|  |
+| ------- |
+| [0177-nth-highest-salary](https://github.com/Akash-Kumar-11/leetcode/tree/master/0177-nth-highest-salary) |
 <!---LeetCode Topics End-->
